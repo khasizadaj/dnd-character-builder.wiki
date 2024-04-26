@@ -7,7 +7,7 @@ Get ready to streamline your Dungeons & Dragons experience and create awesome cu
 * **Effortless Customization:** Build unique D&D characters without the tedious number-crunching.
 * **Game-ready Tools:** Access essential tools at your fingertips to enhance your gameplay.
 
-### Features Unlocked After Setup:
+## Features Unlocked After Setup:
 
 * **Health Points Tracker:** Effortlessly monitor your character's health, adjust HP with a click, and reset after rests for fast-paced combat.
 * **Weapon Manager:** Master your attacks! View your weapon stats, let the tool roll for you, and get detailed breakdowns of attack and damage results.
