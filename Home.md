@@ -1,26 +1,31 @@
-# Welcome to the dnd-character-builder wiki!
+# Welcome to the DnD Character Builder Wiki!
 
-This project aims to simplify having custom DND characters without lots of hustle and provides a lot of tools to use in the game!
+Get ready to streamline your Dungeons & Dragons experience and create awesome custom characters with ease! Our DnD Character Builder takes the hassle out of character management and empowers you with handy in-game tools.
 
-## What do you get by using DnD Character Builder?
+## Why use the DnD Character Builder?
 
-After you set your character up, you will get access to 3 tools:
-- Health Points Tracker
-- Weapon Manager
-- Ability Tracker
+* **Effortless Customization:** Build unique D&D characters without the tedious number-crunching.
+* **Game-ready Tools:** Access essential tools at your fingertips to enhance your gameplay.
 
-### Health Points Tracker
+### Features Unlocked After Setup:
 
-The Health Points Tracker helps you easily monitor and manage your character's health in Dungeons & Dragons (DND).
+* **Health Points Tracker:** Effortlessly monitor your character's health, adjust HP with a click, and reset after rests for fast-paced combat.
+* **Weapon Manager:** Master your attacks! View your weapon stats, let the tool roll for you, and get detailed breakdowns of attack and damage results.
+* **Ability Tracker:** Keep tabs on your character's skills and abilities (coming soon!).
 
-* **Current HP:** This number (e.g., 239) represents your character's remaining health points.
-* **Max HP:** This number (e.g., 239) shows your character's total health pool.
+Ready to dive in? Get started and simplify your D&D adventures!
 
-#### Actions
+### Keep Track of Your Health, Not the Math
 
-* **Damage (-):** This action subtracts health points from your character's current total, reflecting damage taken.
-* **Heal (+):** This action adds health points to your character, representing the effects of healing spells or potions.
-* **Restore HP (Reset):** This action instantly restores your character's health points back to their maximum value.
+The Health Points Tracker makes managing your character's health a breeze in Dungeons & Dragons. Here's how:
+
+* **Simple at a Glance:** See your character's current HP and their max HP in one clear spot.
+* **Damage and Healing Made Easy:**
+    * Took a hit? Tap the "Damage" button to quickly subtract HP.
+    * Received a healing spell? Press "Heal" to add HP back.
+* **Full Reset, Fast:** Need a quick refresh after a rest? Hit the "Restore HP" button to instantly set your HP back to its maximum.
+
+Forget complicated calculations and focus on staying alive during those intense D&D battles!
 
 ### Master Your Combat with the Weapon Manager
 
