@@ -39,3 +39,11 @@ Are you tired of fumbling with dice and calculating damage during combat? The We
     * _Damage Breakdown:_ Understand exactly how your damage was calculated – dice rolls, damage types, and any extra modifiers!
 
 With the Weapon Manager, you'll spend less time on the mechanics and more time strategizing your next epic move!
+
+### Track Your Abilities with Ease
+
+The Ability Tracker is your go-to resource for managing and understanding all your character's abilities in Dungeons & Dragons. Here's what it does for you:
+
+* **All Abilities in One Place:** See every ability your character possesses, neatly organized and showing whether it comes from your class or subclass.
+* **Handles Multiple Classes:** Got a character with a mix of classes or subclasses? No problem! The Ability Tracker keeps everything sorted.
+* **Plan Ahead:** The tracker marks abilities you haven't unlocked yet, often with a dimmed appearance and a level tag (like "6th Lvl"). This helps you anticipate your character's future powers!
