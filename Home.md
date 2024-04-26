@@ -13,12 +13,12 @@ After you set your character up, you will get access to 3 tools:
 
 The Health Points Tracker helps you easily monitor and manage your character's health in Dungeons & Dragons (DND).
 
-Current HP: This number (e.g., 239) represents your character's remaining health points.
-Max HP: This number (e.g., 239) shows your character's total health pool.
+* **Current HP:** This number (e.g., 239) represents your character's remaining health points.
+* **Max HP:** This number (e.g., 239) shows your character's total health pool.
 
 #### Actions
 
-- Damage (-): This action subtracts health points from your character's current total, reflecting damage taken.
-- Heal (+): This action adds health points to your character, representing the effects of healing spells or potions.
-- Restore HP (Reset): This action instantly restores your character's health points back to their maximum value.
+* **Damage (-):** This action subtracts health points from your character's current total, reflecting damage taken.
+* **Heal (+):** This action adds health points to your character, representing the effects of healing spells or potions.
+* **Restore HP (Reset):** This action instantly restores your character's health points back to their maximum value.
 
